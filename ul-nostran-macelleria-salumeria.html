@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ul Nostran Macelleria Salumeria · Acquarossa</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Macelleria à Acquarossa">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Manrope:wght@400;500;700&display=swap">
+<style>
+/* Layout: sticky bar, full-bleed colour hero with a stamp, pages switched by the menu */
+:root{
+  --accent:#8f2a2a; --accent-ink:#fff; --paper:#fbf8f4; --card:#fff; --ink:#1d1a17; --muted:#6b625a; --line:#e8e0d6; --soft:#f3ece4;
+  --display:"Fraunces",Georgia,serif; --body:"Manrope",system-ui,-apple-system,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--body);font-size:16px;line-height:1.6;color:var(--ink);background:var(--paper)}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);line-height:1.15;text-wrap:balance;margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.demo{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding-block:8px}
+.demo .wrap{display:flex;gap:6px 14px;justify-content:center;flex-wrap:wrap;align-items:center}
+.demo b{color:#ffd88a}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--card)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap;padding-block:8px}
+.brand{font-family:var(--display);font-weight:800;font-size:1.25rem;color:var(--accent);text-decoration:none}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500;font-size:.95rem;padding:8px 12px;border-radius:999px;color:var(--muted)}
+nav a[aria-current="page"]{background:var(--accent);color:var(--accent-ink)}
+nav a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hero{background:var(--accent);color:var(--accent-ink);position:relative;overflow:hidden}
+.hero.img{background:linear-gradient(90deg,rgba(0,0,0,.72),rgba(0,0,0,.25)),var(--img) center/cover,var(--accent)}
+.hero .wrap{padding-block:72px 64px;display:grid;gap:18px;max-width:1040px}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:700;opacity:.85}
+.hero h1{font-size:clamp(2.2rem,6vw,4rem);max-width:14ch}
+.hero p{font-size:1.15rem;max-width:44ch;margin:0;opacity:.95}
+.stamp{position:absolute;right:-40px;bottom:-40px;width:220px;height:220px;border-radius:50%;border:2px dashed rgba(255,255,255,.35);display:grid;place-items:center;text-align:center;font-family:var(--display);font-size:1.1rem;transform:rotate(-12deg);padding:30px}
+@media(max-width:700px){.stamp{display:none}}
+.actions{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:12px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:700}
+.btn.light{background:#fff;color:var(--ink)}
+.btn.wa{background:#1fa855;color:#fff}
+.btn.main{background:var(--accent);color:var(--accent-ink)}
+section{padding-block:56px}
+.sec-head{display:grid;gap:6px;margin-bottom:26px}
+.sec-head h2{font-size:clamp(1.6rem,3.5vw,2.3rem)}
+.sec-head p{color:var(--muted);margin:0;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;display:grid;gap:6px;align-content:start}
+.item h3{font-size:1.15rem}
+.item p{margin:0;color:var(--muted);font-size:.95rem}
+.price{font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+.band{background:var(--soft)}
+.split{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:start}
+@media(max-width:760px){.split{grid-template-columns:1fr}}
+.split>*{min-width:0}
+.quote{font-family:var(--display);font-size:1.35rem;line-height:1.4;margin:0}
+.facts{display:grid;gap:10px}
+.fact{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-block:10px}
+.fact span:last-child{font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.today{display:inline-block;background:var(--accent);color:var(--accent-ink);border-radius:999px;font-size:.75rem;padding:2px 8px;margin-left:6px;vertical-align:middle}
+.mapbox{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;display:grid;gap:12px}
+form{display:grid;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+label{display:grid;gap:4px;font-weight:500;font-size:.92rem}
+input,textarea,select{font:inherit;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);width:100%}
+.ok{background:#e7f6ec;color:#185c33;border-radius:10px;padding:12px}
+footer{background:var(--ink);color:#d9d2ca;font-size:.9rem}
+footer .wrap{padding-block:28px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.wa-float{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));background:#1fa855;color:#fff;border-radius:999px;padding:12px 16px;font-weight:700;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.2);z-index:6}
+.page[hidden]{display:none!important}
+@media(prefers-reduced-motion:no-preference){.page{animation:fade .35s ease}@keyframes fade{from{opacity:.4;transform:translateY(6px)}to{opacity:1;transform:none}}}
+</style>
+
+</head>
+<body>
+<div class="demo" id="demoBar"><div class="wrap"><span id="demoText"></span></div></div>
+<header><div class="wrap"><a class="brand" href="#accueil" id="brand"></a><nav id="nav"></nav></div></header>
+
+<main>
+  <div class="page" id="p-accueil">
+    <div class="hero" id="hero"><div class="wrap">
+      <span class="eyebrow" id="eyebrow"></span>
+      <h1 id="h1"></h1>
+      <p id="slogan"></p>
+      <div class="actions"><a class="btn light" id="callBtn"></a><a class="btn wa" id="waBtn" target="_blank" rel="noopener">WhatsApp</a></div>
+    </div><div class="stamp" id="stamp"></div></div>
+    <section><div class="wrap">
+      <div class="sec-head"><span class="eyebrow" style="color:var(--accent)" id="hlEye"></span><h2 id="hlTitle"></h2></div>
+      <div class="grid" id="highlights"></div>
+    </div></section>
+    <section class="band"><div class="wrap split">
+      <div class="sec-head" style="margin:0"><h2 id="aboutTitle"></h2><p id="about" style="color:var(--ink)"></p></div>
+      <div class="facts" id="quickFacts"></div>
+    </div></section>
+  </div>
+
+  <div class="page" id="p-offre" hidden>
+    <section><div class="wrap">
+      <div class="sec-head"><h2 id="offreTitle"></h2><p id="offreIntro"></p></div>
+      <div class="grid" id="services"></div>
+    </div></section>
+  </div>
+
+  <div class="page" id="p-infos" hidden>
+    <section><div class="wrap split">
+      <div><div class="sec-head"><h2 id="hoursTitle"></h2></div><div class="facts" id="hours"></div></div>
+      <div class="mapbox"><h3 id="findTitle"></h3><p id="addr" style="margin:0"></p><a class="btn main" id="mapLink" target="_blank" rel="noopener"></a></div>
+    </div></section>
+  </div>
+
+  <div class="page" id="p-contact" hidden>
+    <section><div class="wrap split">
+      <div class="sec-head"><h2 id="contactTitle"></h2><p id="contactIntro"></p>
+        <div class="facts" style="margin-top:12px" id="contactFacts"></div></div>
+      <form id="form">
+        <label for="f-name"><span id="lName"></span><input id="f-name" required></label>
+        <label for="f-phone"><span id="lPhone"></span><input id="f-phone" inputmode="tel" required></label>
+        <label for="f-msg"><span id="lMsg"></span><textarea id="f-msg" rows="4" required></textarea></label>
+        <button class="btn main" type="submit" id="send"></button>
+        <div class="ok" id="ok" hidden></div>
+      </form>
+    </div></section>
+  </div>
+</main>
+
+<footer><div class="wrap"><span id="foot1"></span><span id="foot2"></span></div></footer>
+<a class="wa-float" id="waFloat" target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+const C = {
+ "nom": "Ul Nostran Macelleria Salumeria",
+ "ville": "Acquarossa",
+ "adresse": "Via Bosco Ciossera 6, 6716 Acquarossa",
+ "telephone": "091 871 28 75",
+ "whatsapp": "41792301117",
+ "image": "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?w=1600&q=70",
+ "demo": true,
+ "langue": "it",
+ "metier": "Macelleria",
+ "couleur": "#8f2a2a",
+ "doux": "#f6ece6",
+ "slogan": "Carne svizzera di qualità, tagliata al momento. Ordinate per telefono o WhatsApp.",
+ "tampon": "Carne svizzera · salumi nostrani",
+ "hlTitre": "I preferiti dei nostri clienti",
+ "navOffre": "I nostri prodotti",
+ "offreIntro": "Prezzi indicativi al chilo. Vi consigliamo e tagliamo su misura.",
+ "services": [
+  [
+   "Entrecôte di manzo",
+   "Frollata sull'osso, tenera e marmorizzata.",
+   "da 69 CHF/kg"
+  ],
+  [
+   "Luganighe nostrane",
+   "Fatte in casa secondo la ricetta ticinese.",
+   "da 28 CHF/kg"
+  ],
+  [
+   "Spiedini della casa",
+   "Marinati da noi, pronti per la griglia.",
+   "2.90 CHF/pz"
+  ],
+  [
+   "Pollo svizzero",
+   "Intero o a pezzi.",
+   "da 19 CHF/kg"
+  ],
+  [
+   "Salumi nostrani",
+   "Mortadella di fegato, salame, coppa.",
+   "da 45 CHF/kg"
+  ],
+  [
+   "Grigliata",
+   "Per 6 persone, ordinare 24 h prima.",
+   "89 CHF"
+  ]
+ ],
+ "apropos": "Una macelleria di quartiere dove ci prendiamo il tempo di consigliare ogni cliente. Lavoriamo con allevatori della regione.",
+ "atouts": [
+  [
+   "Origine",
+   "Svizzera"
+  ],
+  [
+   "Ordini",
+   "Telefono o WhatsApp"
+  ],
+  [
+   "Ritiro",
+   "Pronto al vostro arrivo"
+  ]
+ ],
+ "horaires": [
+  [
+   "Lunedì",
+   "Chiuso",
+   [
+    0
+   ]
+  ],
+  [
+   "Martedì – Venerdì",
+   "7.30 – 12 · 14 – 18.30",
+   [
+    1,
+    2,
+    3,
+    4
+   ]
+  ],
+  [
+   "Sabato",
+   "7.30 – 16",
+   [
+    5
+   ]
+  ],
+  [
+   "Domenica",
+   "Chiuso",
+   [
+    6
+   ]
+  ]
+ ],
+ "waTexte": "Buongiorno, vorrei ordinare:"
+};
+// Pour un client : remplace telephone et whatsapp, adapte services, horaires et apropos, puis mets demo: false.
+const L = {
+ it: {
+  nav:{accueil:"Home",offre:C.navOffre||"I nostri prodotti",infos:"Orari e accesso",contact:"Contatto"},
+  call:"Chiamare", hl:"Da non perdere", about:"Chi siamo", hours:"Orari", find:"Dove siamo", map:"Apri in Google Maps",
+  contact:"Ordinare o prenotare", contactIntro:"Scriveteci, rispondiamo in giornata.", name:"Nome", phone:"Telefono", msg:"Il vostro messaggio o ordine", send:"Invia il messaggio",
+  ok:"Grazie! Il messaggio è pronto. Sul sito vero arriva direttamente al negozio.", today:"oggi", tel:"Telefono", adr:"Indirizzo",
+  demo:"Esempio di sito creato da Kayhan per", demo2:"200 CHF con dominio .ch · altre pagine possibili"
+ }
+};
+const T = L[C.langue] ? L[C.langue] : C.langue === "de" ? {
+  nav:{accueil:"Start",offre:C.navOffre||"Angebot",infos:"Öffnungszeiten",contact:"Kontakt"},
+  call:"Anrufen", hl:"Beliebt", about:"Über uns", hours:"Öffnungszeiten", find:"So finden Sie uns", map:"In Google Maps öffnen",
+  contact:"Bestellen oder reservieren", contactIntro:"Schreiben Sie uns, wir melden uns am selben Tag.", name:"Name", phone:"Telefon", msg:"Ihre Nachricht oder Bestellung", send:"Nachricht senden",
+  ok:"Danke! Ihre Nachricht ist bereit. Auf der echten Website kommt sie direkt beim Geschäft an.", today:"heute", tel:"Telefon", adr:"Adresse",
+  demo:"Beispiel-Website, erstellt von Kayhan für", demo2:"200 CHF inkl. .ch-Domain · weitere Seiten möglich"
+} : {
+  nav:{accueil:"Accueil",offre:C.navOffre||"Nos produits",infos:"Horaires & accès",contact:"Contact"},
+  call:"Appeler", hl:"Les incontournables", about:"Qui sommes-nous", hours:"Horaires", find:"Nous trouver", map:"Ouvrir dans Google Maps",
+  contact:"Commander ou réserver", contactIntro:"Écrivez-nous, nous répondons dans la journée.", name:"Nom", phone:"Téléphone", msg:"Votre message ou commande", send:"Envoyer le message",
+  ok:"Merci ! Votre message est prêt. Sur le vrai site, il arrive directement au commerce.", today:"aujourd'hui", tel:"Téléphone", adr:"Adresse",
+  demo:"Exemple de site créé par Kayhan pour", demo2:"200 CHF avec nom de domaine .ch · pages supplémentaires possibles"
+};
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const r = document.documentElement.style;
+r.setProperty("--accent", C.couleur); r.setProperty("--soft", C.doux || "#f3ece4");
+if (C.demo) { $("demoText").innerHTML = `${T.demo} <b>${esc(C.nom)}</b> · ${T.demo2}`; } else { $("demoBar").hidden = true; }
+$("brand").textContent = C.nom;
+const pages = ["accueil","offre","infos","contact"];
+$("nav").innerHTML = pages.map(p => `<a href="#${p}" data-p="${p}">${T.nav[p]}</a>`).join("");
+if (C.image) { $("hero").classList.add("img"); $("hero").style.setProperty("--img", `url('${C.image}')`); }
+$("eyebrow").textContent = C.metier + " · " + C.ville;
+$("h1").textContent = C.titre || C.nom; $("slogan").textContent = C.slogan; $("stamp").textContent = C.tampon || "";
+const tel = C.telephone, wa = "https://wa.me/" + C.whatsapp + "?text=" + encodeURIComponent(C.waTexte || "Bonjour");
+$("callBtn").href = "tel:" + tel.replace(/\s/g,""); $("callBtn").textContent = T.call + " · " + tel;
+$("waBtn").href = wa; $("waFloat").href = wa;
+$("hlEye").textContent = T.hl; $("hlTitle").textContent = C.hlTitre;
+const card = s => `<div class="item"><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p>${s[2] ? `<span class="price">${esc(s[2])}</span>` : ""}</div>`;
+$("highlights").innerHTML = C.services.slice(0,3).map(card).join("");
+$("aboutTitle").textContent = T.about; $("about").textContent = C.apropos;
+const todayIdx = (new Date().getDay() + 6) % 7;
+const fact = (a,b,hl) => `<div class="fact"><span>${esc(a)}${hl ? `<span class="today">${T.today}</span>` : ""}</span><span>${esc(b)}</span></div>`;
+$("quickFacts").innerHTML = (C.atouts||[]).map(a => fact(a[0], a[1])).join("");
+$("offreTitle").textContent = T.nav.offre; $("offreIntro").textContent = C.offreIntro || "";
+$("services").innerHTML = C.services.map(card).join("");
+$("hoursTitle").textContent = T.hours;
+$("hours").innerHTML = C.horaires.map((h,i) => fact(h[0], h[1], h.length > 2 && h[2].includes(todayIdx))).join("");
+$("findTitle").textContent = T.find; $("addr").textContent = C.adresse;
+$("mapLink").href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(C.nom + " " + C.adresse); $("mapLink").textContent = T.map;
+$("contactTitle").textContent = T.contact; $("contactIntro").textContent = T.contactIntro;
+$("contactFacts").innerHTML = fact(T.tel, tel) + fact("WhatsApp", "+" + C.whatsapp) + fact(T.adr, C.adresse);
+$("lName").textContent = T.name; $("lPhone").textContent = T.phone; $("lMsg").textContent = T.msg; $("send").textContent = T.send;
+$("form").addEventListener("submit", e => { e.preventDefault(); $("ok").textContent = T.ok; $("ok").hidden = false; e.target.reset(); });
+$("foot1").textContent = "© " + new Date().getFullYear() + " " + C.nom; $("foot2").textContent = C.adresse + " · " + tel;
+function show() {
+  const p = pages.includes(location.hash.slice(1)) ? location.hash.slice(1) : "accueil";
+  pages.forEach(x => { $("p-" + x).hidden = x !== p; });
+  document.querySelectorAll("nav a").forEach(a => { if (a.dataset.p === p) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
+  window.scrollTo(0, 0);
+}
+addEventListener("hashchange", show); show();
+document.title = C.nom + " · " + C.ville;
+</script>
+
+</body>
+</html>
